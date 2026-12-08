@@ -1,0 +1,9 @@
+project: savantenvs/tinc
+target: str2net
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/str2net/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_str2net
+    libfuzzer: true
+    timeout: 5

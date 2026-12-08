@@ -1,0 +1,13 @@
+Name = alpha
+# comment
+Address = 192.0.2.1 655
+Subnet = 10.0.0.0/24
+Subnet = fd00::/64#5
+Port = 655
+PMTUDiscovery = yes
+
+   
+-----BEGIN ED25519 PUBLIC KEY-----
+abc
+-----END ED25519 PUBLIC KEY-----
+Ed25519PublicKey = 6Y3wDcOpjBCdXCgFMzhB2wcWPnPq8eM5VtF1RNw3GdA

@@ -1,0 +1,9 @@
+project: savantenvs/tinc
+target: sptps_record
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sptps_record/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sptps_record
+    libfuzzer: true
+    timeout: 5
